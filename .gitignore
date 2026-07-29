@@ -1,0 +1,36 @@
+﻿## Core Build Outputs
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio Cache and Workspaces
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## JetBrains Rider / Resharper
+.idea/
+*.sln.DotSettings.user
+
+## OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## .NET Core / .NET User Secrets & Local Settings
+appsettings.Development.json
+UserSecretsId
+
+## Test & Code Coverage Outputs
+TestResults/
+*.sequor
+*.coverage
+*.coveragexml
+
+## Crash Dumps & Log Files
+*.log
+*.apkg
+*.dmp
